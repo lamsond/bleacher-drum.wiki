@@ -1,0 +1,14 @@
+### Default Date Picker
+The default widget for a Django date field isn't much more than a text box with date validation<br>
+![](https://lh3.googleusercontent.com/Y1SoyXOz_4JAbmi1H_HWZQGLEPg_gG4UHPamATeEw5Tb4PXsyG_o9p4RCcisptnBZ49Z1-HjXZCb3Zue3zBpnQ_DvYFOwNntKTIHR7GiRbhj5jt80gwA8vmwLWx3cN24j-dceooz-z6DKNWg4FYAOX_WrCVjhe4WUJkPQwfK_60-JH2KKxSskd8Qi2hPN42lKVBp68aX3KFOrF0hqyx1kAExXrZ4QzHeaSEK1NaI44bpiTqhj0w2DrKdKRCgDm9JJ5aKkAuN_IJBNdYkjJfMp7c9xALUm_5o-j0osM5EaZ5mgOjgxdOZrI4rnOYZeYDAsxUDxLajxMlVAG9izeSD6jsZ4nK863mOCQmCFs4g1MsIomh4QQIK-kAhweVLoJaPKkO8y_IT7-xaNkaTcFYb3ppz5t7LTS8p6MSXufAKgqwhWJKnabSU5vFOYYJQNW8w2WsYLknEKf5bIAW9Zr3S692fKjyyZGPN20TeWs_jJe5wkMKleeCjH3E4pHnZLZPVMcNVWUfFdpiV8I3MfaHvoHqRCz6RB5BS-EH2nm71WVpP6u8YFGiNhUMi4kgdfksOic04f3h2qWlkDhiY-qwZhkbCg8ZDrmynpkItMdJvMTZJEsh5lpEXQLt6Ci6dkn8GXltaoV-YIJG9d3eE4yYbWbF82IEJtnhq26hm2ibBrU--9DjjMZ5cvZK3jZY0BNrQOQQxcvahgO-KiQpTnEiyH3LW=w324-h208-no)
+### Changing the Default
+_forms.py_
+1. first we must import the widget we want to use
+`from django.forms.widgets import SelectDateWidget`
+2. then we add an attribute _widgets_ to the _Meta_ inner class of the **ModelForm**
+`widgets = {'date': SelectDateWidget}`
+3. we now have drop downs for the month/day/year
+![](https://lh3.googleusercontent.com/VO7LPBF1bft75Z_b_o06zFHGXF-6rAGJimtycqNEoDBz18GJ9tDXc24AOA6Xrh0iVQByvqRO9gMSyV8HL-fNEBdhy5wySp9Jrtr_c5dgq-FODxandb7ToxU6nMCjkbONSgQlR8d8ZUlMCUvSPDQR71AKx7Zkr-0Pu1H7Jmbo4eUgCm_7fBvY54W9VXWBxxdAExrg5OClqHhTLbNiVxhY0wDoZppVPlfmk0IuYLUjBYuBMtG-IRhEw3RdZpAHtViEAyE6FrTCCCpH1FDwDF-HANMuGw_Cm4W0mNHhohy-liGZ87LHJW7oLlcMelojSBb1GD13ui5nbaOCMFC59LygBjmzLTp9Sg4r6I-jb3By9cFlOg2NXFDyapvl0nDwifdgyQTeBUyELVqv-73CiKBeNWppu817kMTBAqeIgvzT-KAncEW78As_JpCGy-_KAJQSdgegUrPxWWRAJGalDdPnBzmUfUpHLRGcElY11A7nKZOieE-KvUQl1Y0az6ibY1oG62anngTPemG_Bcwq3DUZ4Kq7AYj0GKgZeytIB8Gw6Mag2YaB0G7MQ6qmPGTMM9RGwLUD7eVuBgaMjH3XeG35mm8xCvVXDJKSrtIig7FJDHqJbxx_XQ2RobPHuQNbAhHqC16X90r3Mif8XXvI5k5cPiTV2exnWtJ9RAVDoygwl_19yIIsoH_0lHgSfUMQ90fgqkbcerrQWSDwk3MLFdr5IkcT=w293-h202-no)
+### Calendar Widget
+I really wanted a Calendar widget, and Django lets you use the widgets from the admin site. It has some JS/CSS dependencies and the drop-downs are good enough for me at this point.
+
