@@ -1,0 +1,8 @@
+### First Attempt
+_models.py_<br>
+using the _datetime_ module<br>
+`date = models.DateField(default=datetime.date.today)`
+this resulted in the following warning everytime the server loaded.<br>
+![](https://lh3.googleusercontent.com/23TxHpk3vDcgb1JDkwRxnHMgmv4CdnqJuDrZa0EaJrlzO8Z_q03HxD6lMwptnp-B7Q87jJsldfUYB6NYKxkC36wuNKfdnn1-ODX0J3B4AC8beGsbOrTzk0O8xX-FtslSdLP1imTWEHdgoPl3qRr_sb1-cgyfVnZkbeZDVTH4Zs-SGlHCoS71zaEIvVUiwtcjeAdJjCah2sDNXf-PavvHzncBcYt_UZAo9r3xvYx9ZENEelvqAiMJ8FckbYEgMe5kVQvVabLAuEkSIzBq7YZ-kVmhRZFAUCIqZ6kaRxiuMCyywuZYX6aRlGNGlLcNq21po5cYWvTChGzAVN6_5pTdmb2EdBnKblBUlXA0Zw4JQQ-jPfKJUu6sIB_KPHTNcgFFPN4UfjF2kCnfwaEfcuJnQGx5J7DqIUf1sP1aHiYRSx031CfMBlpLKQ88QFkgrFNqscMsjQYQ2iLEP2h06rEv8mlqOlnVltwskVyyFvYIHqb1hSotKMEi2ttedhIRHQQmyrLArqkqb_4eL1uTXm28sVCBV51CQne4ZsLzhgic_q2_NnSNCCDE-RTlwvG0FuB-grrXiITrJFHHo5pQuNLomXkcqNQE4Kswj4m2y-OS_oITxKRKQotUaYWKQsxiw_glyT7NkVIuq7KAuWGmS4FIT__cg6_Gn17Q2hjbYQwCl7AURh9MStecsNC1_INGpxoHjgwqnKU4vxwkm06oWjwQ75y1=w651-h104-no)
+### Second Attempt...do what it tells you to do
+`date = models.DateField(default=django.utils.timezone.now)`
